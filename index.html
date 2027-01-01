@@ -19,12 +19,12 @@ const W = {
   message: "আমাদের জীবনের সবচেয়ে সুন্দর দিনে আপনার উপস্থিতি ও দোয়া আমাদের আনন্দকে পূর্ণ করবে। সপরিবারে আসবেন।",
   music: "music.mp3",
   video: "video.mp4",                  // ফাইলের নাম অথবা YouTube লিংক
-  album: ["album1.jpg","album2.jpg","album3.jpg","album4.jpg","album5.jpg","album6.jpg"],
+  album: ["album1.png","album2.png","album3.png","album4.png","album5.jpg","album6.jpg"],
   slides: [
-    { photo: "photo1.jpg", text: "দুটি মন, একটি পথ — আজ থেকে একসাথে চলার শুরু।" },
-    { photo: "photo2.jpg", text: "তোমার হাসিতেই আমার প্রতিটি সকাল আলো হয়ে ওঠে।" },
-    { photo: "photo3.jpg", text: "ভালোবাসা মানে পাশে থাকা, রোদে কিংবা বৃষ্টিতে।" },
-    { photo: "photo4.jpg", text: "দুই পরিবারের মিলনে লেখা হোক নতুন এক গল্প।" }
+    { photo: "album1.png", text: "দুটি মন, একটি পথ — আজ থেকে একসাথে চলার শুরু।" },
+    { photo: "album2.png", text: "তোমার হাসিতেই আমার প্রতিটি সকাল আলো হয়ে ওঠে।" },
+    { photo: "album3.png", text: "ভালোবাসা মানে পাশে থাকা, রোদে কিংবা বৃষ্টিতে।" },
+    { photo: "album4.png", text: "দুই পরিবারের মিলনে লেখা হোক নতুন এক গল্প।" }
   ]
 };
 /* ========= এডিট অংশ শেষ ========= */
@@ -67,6 +67,10 @@ video,iframe{width:100%;border:0;border-radius:12px;margin:12px 0;aspect-ratio:1
 .album img{width:100%;height:100%;object-fit:cover;display:block}
 #big img{width:100%;max-height:65vh;object-fit:contain}
 #rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+.slider{height:auto;aspect-ratio:3/4.4;border-radius:18px}
+.slide img{position:absolute;top:0;left:0;height:calc(100% - 96px);object-fit:contain}
+.slide p{height:96px;padding:10px 14px;background:var(--deep);font-size:1.05rem;display:grid;place-items:center}
+.album img{object-fit:contain;background:var(--deep)}
 </style>
 </head>
 <body>
